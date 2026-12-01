@@ -1,0 +1,16 @@
+{
+  "title": "Sample demo",
+  "voice": "af_heart",
+  "speed": 1.04,
+  "lead_in": 2.3,
+  "tail": 0.6,
+  "music": "bright-corporate",
+  "music_db": -15,
+  "scene_whoosh": true,
+  "forbidden": [
+    "Lorem"
+  ],
+  "duck_ratio": 3.5,
+  "duck_release": 650,
+  "scene_whoosh_db": -22
+}

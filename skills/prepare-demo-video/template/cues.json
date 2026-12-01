@@ -1,0 +1,16 @@
+[
+ {"at": 0.15, "sfx": "hit", "db": -9, "trim": 0.9},
+ {"at": 0.62, "sfx": "hit", "db": -9, "trim": 0.9},
+ {"at": 1.09, "sfx": "hit", "db": -9, "trim": 0.9},
+ {"at": "W(1,0)-1.0", "sfx": "riser", "db": -14},
+ {"at": "W(1,0.05)", "sfx": "hit", "db": -10, "trim": 2.2},
+ {"at": "W(3,0.2)", "sfx": "blip", "db": -13},
+ {"at": "W(3,0.55)", "sfx": "blip", "db": -13},
+ {"at": "W(3,0.85)", "sfx": "chime", "db": -13},
+ {"at": "W(5,0.3)", "sfx": "click", "db": -6},
+ {"at": "W(6,0.1)", "sfx": "sparkle-fill", "db": -11, "trim": 1.4},
+ {"at": "W(6,0.7)", "sfx": "key", "db": -9},
+ {"at": "W(7,0.4)", "sfx": "pop", "db": -9},
+ {"at": "W(8,0)", "sfx": "hit", "db": -10, "trim": 2.0},
+ {"at": "W(8,0.5)", "sfx": "shimmer", "db": -14}
+]

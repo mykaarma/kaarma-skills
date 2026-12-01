@@ -1,0 +1,4 @@
+Fonts: Lato (SIL OFL 1.1), JetBrains Mono (SIL OFL 1.1), Material Symbols Rounded (Apache 2.0) — Google Fonts, bundled locally.
+Music (audio/music) and sound effects (audio/sfx): Mixkit, Mixkit free license (https://mixkit.co/license/).
+Logos (logos/): myKaarma brand assets — internal use.
+Add stock photos to real/ with their source URL and license (Unsplash License recommended).
