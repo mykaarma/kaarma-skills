@@ -1,0 +1,11 @@
+[
+ ["s1", "What if every inspection filled itself in, before the technician even touched the car?", 0.5],
+ ["s1", "Let's see how Smart Inspect works with myKaarma.", 1.4],
+ ["s2", "Here's how it flows.", 0.4],
+ ["s2", "A scan arrives, myKaarma finds the right car, and the results land in the inspection.", 1.2],
+ ["s3", "On the route sheet, scanned cars light up.", 0.5],
+ ["s3", "One click opens the inspection.", 1.0],
+ ["s4", "Readings are already filled in, and the technician can always override them.", 1.2],
+ ["s5", "The customer gets the report, right on their phone.", 1.2],
+ ["s6", "Scan once. See it everywhere.", 1.0]
+]
